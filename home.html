@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event-Hub | Main Home</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Event-Hub</h1>
+      <nav>
+        <a href="#halls">Venues</a>
+        <a href="#caterers">Caterers</a>
+        <a href="#contact">Contact</a>
+        <a href= "login.html" class="Login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Connect Clients, Halls & Catering Services</h2>
+      <p>Find the perfect venue and catering for your dream wedding.</p>
+      <div class="search-fields">
+        <input type="text" placeholder="Location" />
+        <input type="date" />
+        <div class="guests-input">
+          <label for="guests" hidden>Number of People</label>
+          <input type="number" id="guests" value="1" min="1" />
+        </div>
+        <button class="search-btn">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENUE SECTION -->
+  <section id="halls" class="scroll-section">
+    <div class="container">
+      <div class="section-heading-strip">
+        <h2>Top Halls</h2>
+      </div>
+      <div class="scroll-wrapper">
+        <div class="scroll-track">
+          <a href="HALLS/grand-ballroom.html" class="card">
+            <img src="IMAGES/hall1.jpg" alt="">
+            <h3>Grand Ballroom</h3>
+          </a>
+          <a href="HALLS/garden-palace.html" class="card">
+            <img src="IMAGES/hall2.jpg" alt="">
+            <h3>Garden Palace</h3>
+          </a>
+          <a href="HALLS/sky-view.html" class="card">
+            <img src="IMAGES/hall3.jpg" alt="">
+            <h3>Sky View Hall</h3>
+          </a>
+          <a href="HALLS/crystal-banquet.html" class="card">
+            <img src="IMAGES/hall4.jpg" alt="">
+            <h3>Crystal Banquet</h3>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATERERS SECTION -->
+  <section id="caterers" class="scroll-section">
+    <div class="container">
+      <div class="section-heading-strip">
+        <h2>Top Caterers</h2>
+      </div>
+      <div class="scroll-wrapper">
+        <div class="scroll-track">
+          <a href="CATERERS/delicious-bites.html" class="card">
+            <img src="IMAGES/caterer1.jpg" alt="">
+            <h3>Delicious Bites</h3>
+          </a>
+          <a href="CATERERS/spice-heaven.html" class="card">
+            <img src="IMAGES/caterer2.jpg" alt="">
+            <h3>Spice Heaven</h3>
+          </a>
+          <a href="CATERERS/flavors-south.html" class="card">
+            <img src="IMAGES/caterer3.jpg" alt="">
+            <h3>Flavors of South</h3>
+          </a>
+          <a href="CATERERS/royal-treats.html" class="card">
+            <img src="IMAGES/caterer4.jpg" alt="">
+            <h3>Royal Treats</h3>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <h2>What Our Clients Say</h2>
+      <blockquote>
+        “Event-Hub made finding our dream venue so simple!” — Jane & John
+      </blockquote>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <p>© 2025 Event-Hub. Contact us: info@Event-Hub.com</p>
+    </div>
+  </footer>
+</body>
+</html>

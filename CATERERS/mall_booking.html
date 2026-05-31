@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mall Venue Booking Form</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+
+  <div class="booking-container">
+    <h1>Mall Venue Booking Form</h1>
+    <form class="booking-form" action="#" method="POST">
+      
+      <div class="form-group">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="eventType">Event Type:</label>
+        <select id="eventType" name="eventType" required>
+          <option value="">Select</option>
+          <option>Wedding</option>
+          <option>Exhibition</option>
+          <option>Product Launch</option>
+          <option>Fashion Show</option>
+          <option>Others</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="eventDate">Event Date:</label>
+        <input type="date" id="eventDate" name="eventDate" required />
+      </div>
+
+      <div class="form-group">
+        <label for="eventTime">Event Time:</label>
+        <input type="time" id="eventTime" name="eventTime" required />
+      </div>
+
+      <div class="form-group">
+        <label for="duration">Duration of Event (in hours/days):</label>
+        <input type="text" id="duration" name="duration" required />
+      </div>
+
+      <div class="form-group">
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests" required />
+      </div>
+
+      <div class="form-group">
+        <label for="mallZone">Preferred Mall Zone / Area:</label>
+        <select id="mallZone" name="mallZone" required>
+          <option value="">Select</option>
+          <option>Atrium</option>
+          <option>Open Lawn</option>
+          <option>Hall</option>
+          <option>Conference Room</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="purpose">Purpose of Booking:</label>
+        <textarea id="purpose" name="purpose" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="wifi">Internet / Wi-Fi Required:</label>
+        <select id="wifi" name="wifi" required>
+          <option value="">Select</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="parking">Need for Parking?</label>
+        <select id="parking" name="parking" required>
+          <option value="">Select</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="vehicles">Number of Vehicles (if parking needed):</label>
+        <input type="number" id="vehicles" name="vehicles" />
+      </div>
+
+      <div class="form-group">
+        <label for="security">Security Requirements?</label>
+        <select id="security" name="security" required>
+          <option value="">Select</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="coordinatorName">On-Site Coordinator Name:</label>
+        <input type="text" id="coordinatorName" name="coordinatorName" required />
+      </div>
+
+      <div class="form-group">
+        <label for="coordinatorPhone">Coordinator's Phone Number:</label>
+        <input type="tel" id="coordinatorPhone" name="coordinatorPhone" required />
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Booking</button>
+    </form>
+  </div>
+
+</body>
+</html>

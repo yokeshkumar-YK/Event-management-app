@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booked Orders | Catering Owner</title>
+  <link rel="stylesheet" href="receipt.css"/>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="site-title">Event-Hub</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <div class="receipt-container">
+    <h1>Booked Orders</h1>
+
+    <!-- Order Cards -->
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Order #1001 - John Doe</h3>
+        <p>Event: Wedding | Date: 2025-08-15 | Guests: 250</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9876543210</p>
+        <p><strong>Email:</strong> john@example.com</p>
+        <p><strong>Event Type:</strong> Wedding</p>
+        <p><strong>Event Time:</strong> 06:00 PM</p>
+        <p><strong>Venue:</strong> Grand Palace, Chennai</p>
+        <p><strong>On-Site Contact:</strong> Michael Raj</p>
+        <p><strong>Cuisine:</strong> South Indian</p>
+        <p><strong>Meal:</strong> Dinner</p>
+        <p><strong>Menu:</strong> Custom Menu - Idly, Sambar, Pongal, Vada</p>
+        <p><strong>Food Type:</strong> Veg</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Repeat for other orders -->
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Order #1002 - Priya Sharma</h3>
+        <p>Event: Birthday | Date: 2025-09-10 | Guests: 80</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9876523456</p>
+        <p><strong>Email:</strong> priya@example.com</p>
+        <p><strong>Event Type:</strong> Birthday</p>
+        <p><strong>Event Time:</strong> 04:00 PM</p>
+        <p><strong>Venue:</strong> Rainbow Party Hall, Coimbatore</p>
+        <p><strong>On-Site Contact:</strong> Anita Singh</p>
+        <p><strong>Cuisine:</strong> North Indian</p>
+        <p><strong>Meal:</strong> High Tea</p>
+        <p><strong>Menu:</strong> Chaat, Sandwich, Juice</p>
+        <p><strong>Food Type:</strong> Veg</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Order #1003 - Ravi Kumar</h3>
+        <p>Event: Corporate Event | Date: 2025-08-30 | Guests: 150</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9988776655</p>
+        <p><strong>Email:</strong> ravi@company.com</p>
+        <p><strong>Event Type:</strong> Corporate Event</p>
+        <p><strong>Event Time:</strong> 12:00 PM</p>
+        <p><strong>Venue:</strong> IT Park Auditorium, Bangalore</p>
+        <p><strong>On-Site Contact:</strong> Rajeev Menon</p>
+        <p><strong>Cuisine:</strong> Continental</p>
+        <p><strong>Meal:</strong> Lunch</p>
+        <p><strong>Menu:</strong> Pasta, Garlic Bread, Salads</p>
+        <p><strong>Food Type:</strong> Both</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Order #1004 - Sneha Raj</h3>
+        <p>Event: Engagement | Date: 2025-10-05 | Guests: 200</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9123456780</p>
+        <p><strong>Email:</strong> sneha@example.com</p>
+        <p><strong>Event Type:</strong> Engagement</p>
+        <p><strong>Event Time:</strong> 07:30 PM</p>
+        <p><strong>Venue:</strong> Elegant Lawns, Hyderabad</p>
+        <p><strong>On-Site Contact:</strong> Sameer Verma</p>
+        <p><strong>Cuisine:</strong> Mixed</p>
+        <p><strong>Meal:</strong> Dinner</p>
+        <p><strong>Menu:</strong> South Indian + Chinese fusion</p>
+        <p><strong>Food Type:</strong> Both</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Toggle details
+    document.querySelectorAll('.toggle-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const details = btn.parentElement.nextElementSibling;
+        details.classList.toggle('show');
+        btn.textContent = details.classList.contains('show') ? 'Hide Details' : 'View Details';
+      });
+    });
+
+    // Accept or Decline logic
+    document.querySelectorAll('.accept-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.order-card');
+        card.classList.remove('declined');
+        card.classList.add('accepted');
+      });
+    });
+
+    document.querySelectorAll('.decline-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.order-card');
+        card.classList.remove('accepted');
+        card.classList.add('declined');
+      });
+    });
+  </script>
+</body>
+</html>

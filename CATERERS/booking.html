@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catering Booking Form</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <div class="booking-container">
+    <h1>Catering Booking Form</h1>
+    <form id="bookingForm" class="booking-form" action="sucess.html" method="get">
+      <!-- all form groups -->
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter email for confirmation" required />
+      </div>
+
+      <div class="form-group">
+        <label for="event_type">Event Type</label>
+        <select id="event_type" name="event_type" required>
+          <option value="" disabled selected>Select event type</option>
+          <option>Wedding</option>
+          <option>Birthday</option>
+          <option>Corporate Event</option>
+          <option>Engagement</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="event_date">Event Date</label>
+        <input type="date" id="event_date" name="event_date" required />
+      </div>
+
+      <div class="form-group">
+        <label for="event_time">Event Time</label>
+        <input type="time" id="event_time" name="event_time" required />
+      </div>
+
+      <div class="form-group">
+        <label for="guest_count">Number of Guests</label>
+        <input type="number" id="guest_count" name="guest_count" placeholder="Approximate guest count" required />
+      </div>
+
+      <div class="form-group">
+        <label for="venue_name">Venue Name</label>
+        <input type="text" id="venue_name" name="venue_name" placeholder="e.g., Grand Ballroom" required />
+      </div>
+
+      <div class="form-group">
+        <label for="venue_address">Venue Address</label>
+        <textarea id="venue_address" name="venue_address" placeholder="Full address with landmarks" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="contact_person">On‑Site Contact Person</label>
+        <input type="text" id="contact_person" name="contact_person" placeholder="Name of coordinator on‑site" required />
+      </div>
+
+      <div class="form-group">
+        <label for="cuisine">Cuisine Type</label>
+        <select id="cuisine" name="cuisine" required>
+          <option value="" disabled selected>Select cuisine</option>
+          <option>South Indian</option>
+          <option>North Indian</option>
+          <option>Chinese</option>
+          <option>Continental</option>
+          <option>Mixed / Fusion</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="meal_type">Meal Type</label>
+        <select id="meal_type" name="meal_type" required>
+          <option value="" disabled selected>Select meal type</option>
+          <option>Breakfast</option>
+          <option>Lunch</option>
+          <option>Dinner</option>
+          <option>High Tea</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="menu">Menu Selection</label>
+        <textarea id="menu" name="menu" placeholder="Mention items or choose from packages" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="food_type">Veg / Non‑Veg</label>
+        <select id="food_type" name="food_type" required>
+          <option value="" disabled selected>Choose one</option>
+          <option>Vegetarian</option>
+          <option>Non‑Vegetarian</option>
+          <option>Both</option>
+        </select>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Booking</button>
+    </form>
+  </div>
+</body>
+</html>

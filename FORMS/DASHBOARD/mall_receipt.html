@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booked Orders | Mall Owner</title>
+  <link rel="stylesheet" href="receipt.css"/>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="site-title">Event-Hub</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <div class="receipt-container">
+    <h1>Booked Venue Orders</h1>
+
+    <!-- Order Cards -->
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Booking #2001 - Karthik Raj</h3>
+        <p>Event: Wedding | Date: 2025-08-18 | Guests: 300</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9087654321</p>
+        <p><strong>Email:</strong> karthik@example.com</p>
+        <p><strong>Event Type:</strong> Wedding</p>
+        <p><strong>Event Time:</strong> 05:30 PM</p>
+        <p><strong>Booked Hall:</strong> Grand Ballroom, Chennai</p>
+        <p><strong>Duration:</strong> Full Day</p>
+        <p><strong>Package Selected:</strong> Wedding Deluxe</p>
+        <p><strong>Price:</strong> ₹65,000</p>
+        <p><strong>Amenities:</strong> AC, Stage, Rooms, Parking</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Booking #2002 - Ayesha Khan</h3>
+        <p>Event: Reception | Date: 2025-09-12 | Guests: 400</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9876123450</p>
+        <p><strong>Email:</strong> ayesha@example.com</p>
+        <p><strong>Event Type:</strong> Reception</p>
+        <p><strong>Event Time:</strong> 07:00 PM</p>
+        <p><strong>Booked Hall:</strong> Sky Lounge, Hyderabad</p>
+        <p><strong>Duration:</strong> Evening</p>
+        <p><strong>Package Selected:</strong> Silver Celebration</p>
+        <p><strong>Price:</strong> ₹45,000</p>
+        <p><strong>Amenities:</strong> AC, DJ Setup, Rooftop Access</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Booking #2003 - Meena Iyer</h3>
+        <p>Event: Engagement | Date: 2025-08-25 | Guests: 180</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9765432180</p>
+        <p><strong>Email:</strong> meena@example.com</p>
+        <p><strong>Event Type:</strong> Engagement</p>
+        <p><strong>Event Time:</strong> 06:30 PM</p>
+        <p><strong>Booked Hall:</strong> Lotus Banquet, Coimbatore</p>
+        <p><strong>Duration:</strong> Half Day</p>
+        <p><strong>Package Selected:</strong> Premium Engagement</p>
+        <p><strong>Price:</strong> ₹35,000</p>
+        <p><strong>Amenities:</strong> Flower Decor, Lighting, Changing Rooms</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-card">
+      <div class="order-summary">
+        <h3>Booking #2004 - Deepak Narayan</h3>
+        <p>Event: Corporate Meetup | Date: 2025-09-30 | Guests: 220</p>
+        <button class="toggle-btn">View Details</button>
+      </div>
+      <div class="order-details">
+        <p><strong>Phone:</strong> +91-9887766554</p>
+        <p><strong>Email:</strong> deepak@business.com</p>
+        <p><strong>Event Type:</strong> Corporate Meetup</p>
+        <p><strong>Event Time:</strong> 10:00 AM</p>
+        <p><strong>Booked Hall:</strong> Metro Convention Center, Bangalore</p>
+        <p><strong>Duration:</strong> 8 Hours</p>
+        <p><strong>Package Selected:</strong> Corporate Executive</p>
+        <p><strong>Price:</strong> ₹70,000</p>
+        <p><strong>Amenities:</strong> Projector, Stage, Wifi, Refreshments</p>
+        <div class="action-buttons">
+          <button class="accept-btn">Accept</button>
+          <button class="decline-btn">Decline</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Toggle details
+    document.querySelectorAll('.toggle-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const details = btn.parentElement.nextElementSibling;
+        details.classList.toggle('show');
+        btn.textContent = details.classList.contains('show') ? 'Hide Details' : 'View Details';
+      });
+    });
+
+    // Accept or Decline logic
+    document.querySelectorAll('.accept-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.order-card');
+        card.classList.remove('declined');
+        card.classList.add('accepted');
+      });
+    });
+
+    document.querySelectorAll('.decline-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.order-card');
+        card.classList.remove('accepted');
+        card.classList.add('declined');
+      });
+    });
+  </script>
+</body>
+</html>

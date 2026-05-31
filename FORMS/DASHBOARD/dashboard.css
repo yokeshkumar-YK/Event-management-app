@@ -1,0 +1,255 @@
+
+/* NAVBAR */
+.navbar {
+  background: #f9faf9;
+  position: sticky;
+  top: 0;
+ 
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  max-width: 1200px;
+  
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #185a9d;
+}
+
+.navbar nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color:#185a9d;
+  font-weight: 500;
+}
+.btn-login {
+  background-color: #fff;       /* valid white */
+  color: #5aad33;             /* green text */
+  padding: 0.4em 1em;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+
+/* GENERAL */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0em;
+  background: #408a9e
+
+}
+
+/* CALENDAR */
+.calendar-box {
+  background: white;
+  padding: 1.5em;
+  margin: 2em 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-box h2 {
+  margin-bottom: 1em;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5em;
+}
+
+.day {
+  background: #eee;
+  padding: 1em;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.day.confirmed {
+  background: #43cea2;
+  color: white;
+}
+
+.day.declined {
+  background: #e74c3c;
+  color: white;
+}
+
+.legend {
+  margin-top: 1em;
+  font-size: 0.9em;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.confirmed-box,
+.declined-box {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+
+.confirmed-box {
+  background: #43cea2;
+}
+
+.declined-box {
+  background: #e74c3c;
+}
+
+
+/* DASH HEADER */
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #5aad33;
+  color: white;
+  padding: 1em;
+  border-radius: 6px;
+  margin-top: 1em;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+  padding: 0.6em 1em;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background: #e0f3d8;
+  color: #333;
+}
+
+.btn-primary.small {
+  padding: 0.4em 0.8em;
+  font-size: 0.9em;
+}
+
+/* PROFILE CARD */
+.profile-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 1em;
+  margin: 1em 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.profile-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #185a9d;
+}
+
+.profile-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  min-width: 120px;
+}
+
+/* SECTION HEADER */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5em;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5em;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+  text-align: left;
+  padding: 0.8em;
+  border-bottom: 1px solid #eee;
+}
+
+table th {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+table td button {
+  padding: 0.4em 0.6em;
+  border: none;
+  border-radius: 3px;
+  margin-right: 0.3em;
+  cursor: pointer;
+}
+
+table td button:hover {
+  background: #d1ffd1;
+}
+
+/* FORM BOX */
+.form-box {
+  background: white;
+  padding: 1.5em;
+  margin: 2em 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form-box h2 {
+  margin-top: 0;
+}
+
+.form-box form input,
+.form-box form select,
+.form-box form textarea {
+  display: block;
+  width: 100%;
+  margin: 0.6em 0;
+  padding: 0.7em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.form-box form label {
+  font-weight: bold;
+  margin-top: 0.8em;
+  display: block;
+}
+
+.form-box form button {
+  margin-top: 1em;
+}

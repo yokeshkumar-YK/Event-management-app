@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page </title>
+  <link rel="stylesheet" href="login.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap">
+</head>
+<body>
+  <div class="container">
+    <div class="login-section">
+      <div class="login-box">
+        <img src="https://i.ibb.co/SVRW4TZ/logo.png" alt="Diprella Logo" class="logo" />
+        <h2>Sign in to Event-Hub
+
+        <form id="loginForm">
+          
+          <p class="or"></p>
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required />
+          
+          <div class="user-type">
+            <label><input type="radio" name="userType" value="provider" required> Service Provider</label>
+            <label><input type="radio" name="userType" value="client"> Client</label>
+          </div>
+
+          <a href="#" class="forgot">Forgot your password?</a>
+          <button type="submit" class="sign-in">SIGN IN</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="signup-panel">
+      <h2>Hello, Friend!</h2>
+      <p>Enter your personal details and start your journey with us</p>
+     
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const user = document.querySelector('input[name="userType"]:checked').value;
+      if (user === 'provider') {
+        window.location.href = 'filter.html';
+      } else {
+        window.location.href = 'home.html';
+      }
+    });
+  </script>
+</body>
+</html>
+`

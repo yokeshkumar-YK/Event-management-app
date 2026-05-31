@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mall-Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css"/>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Event-Hub</h1>
+      <nav>
+        <a href="#venues">Venues</a>
+        <a href="#bookings">Bookings</a>
+        <a href="login.html" class="btn-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Profile Section -->
+  <section class="profile-card">
+    <img src="owner-photo.jpg" alt="Mall Owner Photo"/>
+    <div class="profile-info">
+      <h2>Grand Ballroom Services</h2>
+      <p><strong>Contact:</strong> ballroom@example.com | +91‑98765‑43210</p>
+      <p><strong>Location:</strong> 123 Celebration Road, Metro City</p>
+      <p><strong>Halls Managed:</strong> Grand Ballroom, Sky Hall, Elite Banquet</p>
+    </div>
+    <div class="profile-actions">
+      <a href="mall_receipt.html" class="btn-primary">Booked Orders</a>
+      <button class="btn-primary">Edit Profile</button>
+    </div>
+  </section>
+
+  <!-- Venue/Package Table -->
+  <section>
+    <div class="section-header">
+      <h2>Hall / Package Manager</h2>
+      <button class="btn-primary small">+ Add New Hall</button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Hall Name</th><th>Capacity</th><th>Price</th><th>Packages</th><th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Grand Ballroom</td><td>500</td><td>₹50,000/day</td><td>Wedding, Reception</td>
+          <td><button>Edit</button> <button>Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Add/Edit Form -->
+  <section class="form-box">
+    <h2>Add / Edit Hall</h2>
+    <form>
+      <!-- Example Form Fields -->
+      <label>Hall Name</label>
+      <input type="text" required />
+
+      <label>Location</label>
+      <input type="text" required />
+
+      <label>Capacity</label>
+      <input type="number" min="1" required />
+
+      <label>Price (₹/day)</label>
+      <input type="number" required />
+
+      <label>Available Packages</label>
+      <textarea placeholder="Eg: Wedding, Reception, Corporate..." required></textarea>
+
+      <label>Amenities</label>
+      <input type="text" placeholder="Eg: AC, Parking, Rooms" required />
+
+      <button type="submit" class="btn-primary">Save</button>
+    </form>
+  </section>
+
+</body>
+</html>

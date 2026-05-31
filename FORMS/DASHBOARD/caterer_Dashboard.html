@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catering Owner Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css"/>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Event-Hub</h1>
+      <nav>
+        <a href="login.html">Home</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Profile Section -->
+  <section class="profile-card">
+    <img src="caterer-photo.jpg" alt="Caterer Photo" />
+    <div class="profile-info">
+      <h2>Fine Eats Catering</h2>
+      <p><strong>Contact:</strong> fine@example.com | +1‑555‑9876</p>
+      <p><strong>Location:</strong> 456 Food Street, Cityville</p>
+      <p><strong>Cuisine:</strong> North Indian, Chinese, Continental</p>
+    </div>
+    <div class="profile-actions">
+      <a href="receipt.html" class="btn-primary">Orders</a>
+      <button class="btn-primary">Edit Profile</button>
+    </div>
+  </section>
+
+  <!-- Calendar Section -->
+  <section class="calendar-box">
+    <h2>Availability Calendar</h2>
+    <div class="calendar">
+      <div class="day confirmed">1</div>
+      <div class="day declined">2</div>
+      <div class="day">3</div>
+      <div class="day confirmed">4</div>
+      <div class="day declined">5</div>
+      <div class="day">6</div>
+      <!-- Add more days as needed -->
+    </div>
+    <div class="legend">
+      <span class="confirmed-box"></span> Confirmed
+      <span class="declined-box"></span> Declined
+    </div>
+  </section>
+
+  <!-- Menu Table Section -->
+  <section>
+    <div class="section-header">
+      <h2>Menu / Package Manager</h2>
+    </div>
+    <table id="menu-table">
+      <thead>
+        <tr>
+          <th>Package</th><th>Price</th><th>Type</th><th>Availability</th><th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Veg Feast</td><td>$20/pp</td><td>Buffet</td><td>Open</td>
+          <td>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Deluxe Combo</td><td>$30/pp</td><td>Buffet</td><td>Closed</td>
+          <td>
+            <button class="delete-btn">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- JS for delete -->
+  <script>
+    document.querySelectorAll('.delete-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        const row = this.closest('tr');
+        row.remove();
+      });
+    });
+  </script>
+</body>
+
+</html>
